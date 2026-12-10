@@ -1,0 +1,297 @@
+{
+  "110000": {
+    "name": "北京市",
+    "url": "/posters/beijing.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "430100": {
+    "name": "长沙市",
+    "url": "/posters/changsha.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "510100": {
+    "name": "成都市",
+    "url": "/posters/chengdu.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "500000": {
+    "name": "重庆市",
+    "url": "/posters/chongqing.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "532900": {
+    "name": "大理白族自治州",
+    "url": "/posters/dali.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": "大理示例主题为大理城市文化，不代表全州各县"
+  },
+  "210200": {
+    "name": "大连市",
+    "url": "/posters/dalian.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "440600": {
+    "name": "佛山市",
+    "url": "/posters/foshan.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "450300": {
+    "name": "桂林市",
+    "url": "/posters/guilin.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "520100": {
+    "name": "贵阳市",
+    "url": "/posters/guiyang.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "330100": {
+    "name": "杭州市",
+    "url": "/posters/hangzhou.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "150100": {
+    "name": "呼和浩特市",
+    "url": "/posters/hohhot.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "330400": {
+    "name": "嘉兴市",
+    "url": "/posters/jiaxing-redboat.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "360200": {
+    "name": "景德镇市",
+    "url": "/posters/jingdezhen.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "530100": {
+    "name": "昆明市",
+    "url": "/posters/kunming.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "310000": {
+    "name": "上海市",
+    "url": "/posters/shanghai.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "330600": {
+    "name": "绍兴市",
+    "url": "/posters/shaoxing.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "210100": {
+    "name": "沈阳市",
+    "url": "/posters/shenyang.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "320500": {
+    "name": "苏州市",
+    "url": "/posters/suzhou.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "650100": {
+    "name": "乌鲁木齐市",
+    "url": "/posters/urumqi.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "610100": {
+    "name": "西安市",
+    "url": "/posters/xian.jpg",
+    "kind": "repository-example",
+    "rights_status": "unknown",
+    "source": "https://github.com/dacnay816y62-hub/regional-culture-poster",
+    "note": ""
+  },
+  "330500": {
+    "name": "湖州市",
+    "url": "/posters/huzhou-reference-v2.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "Generated with image_gen using user-provided Changsha, Chongqing and Jiaxing style references",
+    "style": "MODE A: ivory-paper monumental glyph double exposure",
+    "note": "AI文化意象，非实景照片或地标还原"
+  },
+  "320100": {
+    "name": "南京市",
+    "url": "/posters/nanjing-reference-v2.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "Generated with image_gen using user-provided Changsha, Chongqing and Jiaxing style references",
+    "style": "MODE A: ivory-paper monumental glyph double exposure",
+    "note": "AI文化意象，非实景照片或地标还原"
+  },
+  "420100": {
+    "name": "武汉市",
+    "url": "/posters/wuhan-reference-v2.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "Generated with image_gen using user-provided Changsha, Chongqing and Jiaxing style references",
+    "style": "MODE A: ivory-paper monumental glyph double exposure",
+    "note": "AI文化意象，非实景照片或地标还原"
+  },
+  "370100": {
+    "name": "济南市",
+    "url": "/posters/jinan-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 济 · 泉巷水影",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "370200": {
+    "name": "青岛市",
+    "url": "/posters/qingdao-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 青 · 岬岸红瓦",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "330200": {
+    "name": "宁波市",
+    "url": "/posters/ningbo-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 甬 · 阁藏书声",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "440100": {
+    "name": "广州市",
+    "url": "/posters/guangzhou-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 穗 · 骑楼荫影",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "230100": {
+    "name": "哈尔滨市",
+    "url": "/posters/harbin-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 冰 · 冰砖晨光",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "350500": {
+    "name": "泉州市",
+    "url": "/posters/quanzhou-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 泉 · 红砖燕脊",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "120000": {
+    "name": "天津市",
+    "url": "/posters/tianjin-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 津 · 渡口旧街",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "410100": {
+    "name": "郑州市",
+    "url": "/posters/zhengzhou-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 郑 · 土层商都",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "440300": {
+    "name": "深圳市",
+    "url": "/posters/shenzhen-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 深 · 渔村新岸",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "340100": {
+    "name": "合肥市",
+    "url": "/posters/hefei-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 庐 · 巢湖烟水",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "140100": {
+    "name": "太原市",
+    "url": "/posters/taiyuan-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 晋 · 古木水殿",
+    "note": "AI 生成文化意象，非实景照片"
+  },
+  "620100": {
+    "name": "兰州市",
+    "url": "/posters/lanzhou-culture.png",
+    "kind": "ai-generated",
+    "rights_status": "generated",
+    "source": "ImageGen · regional-culture-poster MODE A",
+    "style": "MODE A · 兰 · 铁桥过河",
+    "note": "AI 生成文化意象，非实景照片"
+  }
+}

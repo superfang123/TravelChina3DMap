@@ -1,0 +1,90 @@
+.city-card-content .attractions-toggle,
+.attractions-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  width: 100%;
+  border: 1px solid #ff9e891d;
+  border-radius: 24px;
+  background: #ff9e8914;
+  color: #ffe0d9;
+  font-size: 13px;
+}
+.attractions-toggle:hover, .attractions-more:hover { background: #ff9e8926; }
+.city-card-content .city-card-source summary {
+  padding: 0;
+  background: none;
+  text-align: left;
+  font-size: 11px;
+  color: #a7aebb;
+}
+.city-attractions { margin: 14px 0 0; color: #a7aebb; font-size: 12px; }
+.attractions-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.attractions-heading h3 { margin: 0; color: #eef1f6; font-size: 13px; font-weight: 500; }
+.attractions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.attraction-tile {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid #ffffff19;
+  border-radius: 12px;
+  background: #242733;
+  animation: attraction-tile-in 360ms cubic-bezier(.23,1,.32,1) var(--tile-delay) both;
+}
+.attraction-tile:hover, .attraction-tile[aria-pressed="true"] { border-color: #ff9e89a8; }
+.attraction-tile-image { aspect-ratio: 16/10; background: #292d39; }
+.attraction-tile-image img, .attraction-detail-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.attraction-no-image { display: grid; place-content: center; justify-items: center; height: 100%; gap: 6px; font-size: 10px; color: #a7aebb; }
+.attraction-tile-label { display: grid; gap: 4px; padding: 8px; }
+.attraction-tile-label strong { font-size: 12px; overflow-wrap: anywhere; font-weight: 500; }
+.attraction-tile-label small { color: #f5a79d; font-size: 10px; }
+.attractions-more { margin-top: 10px; min-height: 32px; }
+@keyframes attraction-tile-in { from { opacity: 0; transform: translateY(9px) scale(.96); } to { opacity: 1; transform: none; } }
+
+.attraction-detail {
+  position: fixed;
+  z-index: 45;
+  inset: 18px 18px 18px auto;
+  width: min(360px, calc(100vw - 36px));
+  max-height: calc(100dvh - 36px);
+  isolation: isolate;
+  border: 1px solid #ff9e8940;
+  border-radius: 20px;
+  background: #171a21fa;
+  box-shadow: -18px 0 54px #000a;
+  color: #eef1f6;
+  animation: attraction-detail-in 420ms cubic-bezier(.23,1,.32,1) both;
+}
+.attraction-detail-scroll { height: 100%; overflow: auto; overscroll-behavior: contain; border-radius: inherit; }
+.attraction-detail-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px; }
+.attraction-detail-top span { display: inline-flex; gap: 6px; align-items: center; color: #a7aebb; font-size: 12px; }
+.attraction-detail-top button { display: grid; place-items: center; border: 0; border-radius: 50%; background: #ffffff0d; width: 34px; height: 34px; }
+.attraction-detail-image { aspect-ratio: 16/10; background: #252833; }
+.attraction-detail-body { padding: 18px; }
+.attraction-detail-body h2 { margin: 8px 0; font-size: 22px; overflow-wrap: anywhere; }
+.attraction-detail-body p { color: #b7bfcc; font-size: 13px; }
+.attraction-detail-body dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 12px; font-size: 12px; }
+.attraction-detail-body dt { color: #a7aebb; }
+.attraction-detail-body dd { margin: 0; overflow-wrap: anywhere; }
+.attraction-detail-links { display: grid; gap: 8px; margin-top: 18px; }
+.attraction-detail-links a { color: #f5a79d; font-size: 12px; overflow-wrap: anywhere; }
+.attraction-detail-links a:hover { text-decoration: underline; }
+.attraction-detail-links svg { vertical-align: middle; }
+@keyframes attraction-detail-in {
+  from { transform: translateX(100%); opacity: .3; box-shadow: -5px 0 26px #ff6b6b80; }
+  to { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .attraction-tile, .attraction-detail { animation: none; }
+}
+
+@media (min-width: 921px) and (min-height: 541px) {
+  body:has(.attraction-detail) .shell {
+    --city-card-right-limit: calc(100vw - 754px);
+  }
+  body:has(.attraction-detail) .popup-leader { visibility: hidden; }
+}

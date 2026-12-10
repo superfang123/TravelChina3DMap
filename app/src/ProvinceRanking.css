@@ -1,0 +1,34 @@
+.province-ranking {
+  position: relative;
+  isolation: isolate;
+  animation: ranking-reveal .62s cubic-bezier(.23,1,.32,1) both;
+}
+.province-ranking::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(100deg, transparent 30%, #ff4d6d42 47%, #ffdfbdc9 50%, #ff754c35 54%, transparent 72%) 100% 0 / 260% 100%;
+  box-shadow: inset 0 0 13px #ff6971a8, inset 0 0 2px #ffdccc;
+  animation: ranking-glint .8s ease-out both;
+  mix-blend-mode: screen;
+}
+.province-ranking header { display: flex; gap: 6px 12px; align-items: baseline; flex-wrap: wrap; }
+.province-ranking h2 { margin: 0; font-size: 14px; font-weight: 500; }
+.province-ranking header span, .province-ranking p, .province-ranking a { color: #a4acba; font-size: 11px; }
+.province-ranking ol { padding: 0; margin: 8px 0; list-style: none; }
+.province-ranking button { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 29px; padding: 4px; color: inherit; background: none; border: 0; border-radius: 5px; text-align: left; font-size: 12px; }
+.province-ranking button:hover { background: #ff8b811c; }
+.province-ranking button strong { margin-left: auto; font-weight: 500; font-variant-numeric: tabular-nums; }
+.ranking-place { min-width: 1.5em; color: #f6a098; font-variant-numeric: tabular-nums; }
+.province-ranking a { display: inline-flex; gap: 4px; align-items: center; }
+@keyframes ranking-reveal { from { opacity: 0; transform: translateX(-14px); clip-path: inset(0 100% 0 0 round 16px); } to { opacity: 1; transform: none; clip-path: inset(0 round 16px); } }
+@keyframes ranking-glint { 0% { opacity: 0; } 28% { opacity: .9; } 100% { opacity: 0; background-position: 0 0; } }
+@media (max-width: 760px) {
+  .province-ranking button { gap: 4px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .province-ranking, .province-ranking::after { animation: none; }
+  .province-ranking::after { display: none; }
+}

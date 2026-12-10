@@ -1,0 +1,154 @@
+/* The overlay positions the card. Its inner scroll area owns the vertical layout. */
+.county-card .city-card-surface {
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #171a21;
+  border: 1px solid #b6a3bf30;
+  box-shadow: 0 18px 52px #0008;
+  color: #eef1f6;
+  font-family: inherit;
+}
+.city-card-scroll {
+  --city-hero-height: 218px;
+  --city-art-fade: 104px;
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: min(660px, calc(100dvh - 48px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #535766 transparent;
+}
+.city-card-hero {
+  position: relative;
+  height: var(--city-hero-height);
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at top, #312a39, #20242d 65%, #171a21);
+}
+.city-card-art {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: calc(var(--city-hero-height) + var(--city-art-fade));
+  overflow: hidden;
+  pointer-events: none;
+  /* The ellipse lets the poster extend farther down in the middle. */
+  mask-image: radial-gradient(ellipse 77% 100% at 50% 0%, #000 50%, #000e 62%, #0008 76%, #0002 91%, transparent 100%);
+}
+.city-card-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.city-card-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(16px) saturate(.72);
+  background:
+    repeating-linear-gradient(115deg, #fff0 0 2px, #fff0 2px, #ffffff09 3px, #fff0 4px),
+    radial-gradient(ellipse at 50% 100%, #171a2155, #e0e4ed14 64%, transparent 82%);
+  mask-image: radial-gradient(ellipse 77% 100% at 50% 0%, transparent 42%, #0005 55%, #000e 75%, #000 100%);
+}
+.city-card-hero:has(.city-card-type-cover) {
+  background:
+    radial-gradient(ellipse at 86% 0%, #b97a601f, transparent 64%),
+    linear-gradient(145deg, #292832, #181b23 74%, #171a21);
+}
+.city-card-type-cover {
+  width: 100%;
+  min-width: 0;
+  padding: 20px 24px;
+  display: grid;
+  gap: 9px;
+  color: #f4e9dc;
+  overflow-wrap: anywhere;
+}
+.city-card-type-cover span { color: #e5b09b; font-size: 11px; }
+.city-card-type-cover strong {
+  font-family: "Songti SC", "Noto Serif SC", SimSun, serif;
+  font-weight: 600;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.16;
+}
+.city-card-type-cover small { color: #b4a7a2; font-size: 9px; letter-spacing: .25em; }
+.city-card-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 8;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #eef1f6;
+  background: #2d323de8;
+}
+.city-card-close:hover { background: #434957; }
+.city-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 18px 20px 20px;
+  color: #eef1f6;
+  min-width: 0;
+}
+.city-card-region {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: #f2aca2;
+  background: #a34e4829;
+  font-size: 11px;
+}
+.city-card-content h2 {
+  margin: 12px 0 4px;
+  font-size: 23px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #eef1f6;
+  overflow-wrap: anywhere;
+}
+.city-card-status { margin: 0; color: #a7aebb; font-size: 12px; }
+.city-card-stats { margin: 20px 0 18px; }
+.city-card-stats h3 { margin: 0 0 10px; font-size: 12px; color: #bec4ce; font-weight: 500; }
+.city-card-stats dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.city-card-metric { display: flex; flex-direction: column; gap: 3px; }
+.city-card-metric + .city-card-metric { border-left: 1px solid #ffffff16; padding-left: 12px; }
+.city-card-metric dd {
+  order: -1;
+  margin: 0;
+  font-size: clamp(21px, 3.5vw, 29px);
+  line-height: 1.1;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.city-card-metric dd span { white-space: nowrap; margin-left: 4px; color: #a7aebb; font-size: 10px; letter-spacing: 0; }
+.city-card-metric dt, .city-card-metric small { color: #a7aebb; font-size: 11px; }
+.city-card-metric dt small { display: block; margin-top: 3px; }
+.city-card-source { font-size: 11px; color: #a7aebb; }
+.city-card-source summary {
+  list-style: none;
+  border-radius: 24px;
+  padding: 10px 12px;
+  text-align: center;
+  background: #ffffff0a;
+  color: #eef1f6;
+  font-size: 13px;
+}
+.city-card-source summary:hover { background: #ffffff13; }
+.city-card-source a, .city-card-source p { overflow-wrap: anywhere; }
+@media (max-width: 920px), (max-height: 540px) {
+  .city-card-scroll {
+    --city-hero-height: clamp(130px, 31dvh, 218px);
+    max-height: calc(100dvh - 34px);
+  }
+}
